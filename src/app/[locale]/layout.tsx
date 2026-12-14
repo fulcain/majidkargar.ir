@@ -26,32 +26,29 @@ export async function generateMetadata({
   const { locale } = await params;
   const isFa = locale === "fa";
 
-  // Main SEO metadata
   const pageTitle = isFa
-    ? "مجید کارگر | برنامه نویس فرانت اند"
-    : "Majid Kargar | Front End Developer";
+    ? "مجید کارگر | برنامه نویس وب"
+    : "Majid Kargar | Web Developer";
 
   const pageDescription = isFa
-    ? "مجید کارگر، برنامه نویس فرانت اند و توسعه دهنده وب با تمرکز بر طراحی و ساخت وب‌سایت‌های مدرن."
-    : "Majid Kargar is a front-end developer creating modern, responsive, and user-friendly websites and web experiences.";
+    ? "مجید کارگر، برنامه نویس وب با تمرکز بر توسعه فرانت اند و طراحی وب‌سایت."
+    : "Majid Kargar is a web developer focused on front-end development and website design.";
 
-  // Open Graph metadata (Facebook, LinkedIn, WhatsApp, etc.)
   const socialTitle = isFa
-    ? "مجید کارگر | ایده‌ها را به تجربه‌های دیجیتال تبدیل می‌کنم"
-    : "Majid Kargar | Turning Ideas Into Digital Experiences";
+    ? "مجید کارگر | توسعه دهنده فرانت اند"
+    : "Majid Kargar | Front-End Developer";
 
   const socialDescription = isFa
-    ? "از طراحی رابط کاربری تا توسعه وب؛ نگاهی به پروژه‌ها، مهارت‌ها و مسیر کاری من در دنیای توسعه وب."
-    : "A look into my work, projects, and approach to building the web. Explore my portfolio and see how I turn ideas into functional digital experiences.";
+    ? "وب‌سایت شخصی و نمونه‌کارهای مجید کارگر. آشنایی با پروژه‌ها و مهارت‌های من در توسعه وب."
+    : "Personal portfolio of Majid Kargar. Explore my web development projects, skills, and experience.";
 
-  // Twitter / X metadata
   const twitterTitle = isFa
     ? "مجید کارگر | توسعه دهنده وب"
-    : "Majid Kargar | Developer, Creator & Problem Solver";
+    : "Majid Kargar | Web Developer";
 
   const twitterDescription = isFa
-    ? "پروژه‌ها و تجربه‌های من در دنیای طراحی و توسعه وب را ببینید."
-    : "Exploring the intersection of design and development. Take a look at my projects, skills, and the things I've been building.";
+    ? "نمونه‌کارها، پروژه‌ها و اطلاعات بیشتر درباره مجید کارگر."
+    : "Web development projects, portfolio, and information about Majid Kargar.";
 
   return {
     title: pageTitle,
@@ -80,8 +77,8 @@ export async function generateMetadata({
           width: 1200,
           height: 630,
           alt: isFa
-            ? "مجید کارگر | توسعه دهنده وب"
-            : "Majid Kargar | Front End Developer",
+            ? "مجید کارگر، برنامه نویس وب"
+            : "Majid Kargar, Web Developer",
         },
       ],
     },
