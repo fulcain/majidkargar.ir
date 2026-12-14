@@ -4,7 +4,6 @@ import "../globals.css";
 import "../../style/devicons.min.css";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { Roboto } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { routing } from "@/src/i18n/routing";
@@ -13,13 +12,6 @@ import { notFound } from "next/navigation";
 const mikhak = localFont({
   src: "../../style/fonts/Mikhak-VF.ttf",
   display: "swap",
-});
-
-const roboto = Roboto({
-  weight: ["300", "400", "500", "700"],
-  subsets: ["latin"],
-  display: "swap",
-  variable: "--font-roboto",
 });
 
 export function generateStaticParams() {
@@ -86,7 +78,7 @@ export default async function RootLayout({
     <html
       lang={isFa ? "fa-IR" : "en-US"}
       dir={isFa ? "rtl" : "ltr"}
-      className={`${mikhak.className} ${roboto.variable}`}
+      className={`${mikhak.className}`}
     >
       <body className="bg-black">
         <NextIntlClientProvider messages={messages}>
